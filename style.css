@@ -1,0 +1,320 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Manrope:wght@400;600;700&display=swap');
+
+:root {
+    --rubro-negro: #140b13;
+    --rubro: #8f1025;
+    --dourado: #f2b84b;
+    --claro: #fff8ef;
+    --texto: #26131a;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    min-width: 320px;
+    margin: 0;
+    color: var(--texto);
+    background: var(--claro);
+    font-family: 'Manrope', sans-serif;
+}
+
+.cabecalho {
+    padding: 2.5rem 1.25rem 1.75rem;
+    color: #fff;
+    text-align: center;
+    background: linear-gradient(135deg, var(--rubro-negro), var(--rubro));
+    border-bottom: 5px solid var(--dourado);
+}
+
+h1, h2 {
+    margin: 0;
+    font-family: 'Barlow Condensed', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+h1 { font-size: clamp(2.5rem, 7vw, 5rem); }
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: clamp(1rem, 5vw, 3rem);
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+nav a:hover, nav a:focus-visible {
+    color: var(--dourado);
+    text-decoration: underline;
+}
+
+main { width: min(100% - 2rem, 1240px); margin: 0 auto; }
+
+.subtitulo { padding: 3rem 0 1rem; text-align: center; }
+.subtitulo h2 { color: var(--rubro); font-size: 2.25rem; }
+
+.fundo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 1.25rem;
+    padding: 1rem 0 3rem;
+}
+
+.card {
+    overflow: hidden;
+    min-height: 350px;
+    text-align: center;
+    background: #fff;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgb(38 19 26 / 12%);
+    transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.card img { display: block; width: 100%; height: 275px; object-fit: cover; }
+.card h2 { padding: 1rem .75rem; color: var(--rubro-negro); font-size: 1.55rem; }
+
+.card:hover, .card:focus-within {
+    border-color: var(--dourado);
+    box-shadow: 0 14px 28px rgb(38 19 26 / 22%);
+    transform: translateY(-6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .card { transition: none; }
+}
+  /* Tudo aqui dentro é CSS — estilo visual da página */
+
+        body {
+            /* Estilo geral da página inteira */
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            /* Define a fonte do texto (tenta usar as fontes na ordem, usa a última se não encontrar) */
+            background-color: #bfbef8;
+            /* Cor de fundo da página (roxo clarinho) */
+            margin: 20px;
+            /* Espaço entre o conteúdo e a borda da janela */
+        }
+
+
+        /* Estilo do cabeçalho do site */
+        header 
+            {
+            background-color: #1e1e57;
+            /* Fundo azul escuro/roxo */
+            color: rgb(255, 255, 255);
+            /* Cor do texto: branco */
+            padding: 20px;
+            /* <Espaço interno entre o texto e as bordas do cabeçalho> */
+            text-align: center;
+            /* Centraliza o texto*/
+            }
+
+
+        /* Estilo dos links dentro da barra de navegação */
+        nav a 
+            {
+
+            color: #ffffff;
+            /* Cor dos links: branco */
+            margin: 0 30px;
+            /* Espaço de 30px entre cada link (horizontal) */
+            text-decoration: none;
+            /* Remove o sublinhado padrão dos links */
+            font-size: 20px;
+            /* Tamanho da fonte dos links */
+            }
+
+
+        /* Estilo que aparece quando o mouse passa sobre o link */
+        nav a:hover {
+            
+            text-decoration: underline;
+            /* Adiciona sublinhado ao passar o mouse */
+            color: aqua;
+            /* Muda a cor para azul ciano */
+        }
+
+
+      
+        /* Estilo do container que envolve todos os cards */
+        .fundo  {
+            display: flex;
+            /* Usa flexbox para organizar os cards lado a lado */
+            gap: 10px;
+            /* Espaço de 10px entre os cards */
+            width: 100%;
+            /* Ocupa 100% da largura disponível */
+            height: 100%;
+            /* Ocupa 100% da altura disponível */
+            flex-wrap: wrap;
+            /* Permite que os cards quebrem para a linha de baixo quando não couberem */
+            justify-content: space-around;
+            /* Distribui os cards com espaço igual ao redor */
+            margin-top: 100px;
+            /* Espaço de 10px acima do container */
+        }
+
+
+        /* Estilo de cada card individualmente */
+        .card {   
+            width: 300px; /* Largura fixa de 300px */
+            height: 350px; /* Altura fixa de 350px */
+            align-items: center; /* Centraliza o conteúdo verticalmente */
+            text-align: center; /* Centraliza o texto */
+            background-color: rgb(93, 90, 186); /* Cor de fundo dos cards (roxo médio) */
+            border-radius: 15px; /* Cantos arredondados */
+            padding: 10px; 
+            
+        }
+
+        .card img {
+            /* Estilo da imagem dentro de cada card */
+            width: 100%;
+            /* Imagem ocupa toda a largura do card */
+            height: 80%;
+            /* Imagem ocupa 80% da altura do card */
+            object-fit: cover;
+            /* Recorta a imagem para preencher o espaço sem distorcer */
+            border-radius: 15px;
+            /* Cantos arredondados na imagem */
+        }
+
+        .card:hover {
+            /* Efeito visual quando o mouse passa sobre o card */
+            transform: translateY(-10px) scale(1.02);
+            /* Move o card 10px para cima e aumenta levemente o tamanho */
+            border-color: #f79708;
+            /* Muda a cor da borda para laranja */
+            box-shadow: 0 15px 20px #8b4141;
+            /* Adiciona uma sombra escura embaixo do card */
+            background-image: url(https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzU0Z3k5MnpycTV3dzlsdHl6OXJ0MXZ4ZmYwZWg4eTUwODEzdHkyayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ov9k1173PdfJWRsoE/giphy.gif);
+        }
+
+        .subtitulo {
+            /* Estilo da div do subtítulo abaixo do cabeçalho */
+            text-align: center;
+            /* Centraliza o texto */
+            color: #ffffff;
+            /* Cor do texto: branco */
+        }  /* Tudo aqui dentro é CSS — estilo visual da página */
+
+        body {
+            /* Estilo geral da página inteira */
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            /* Define a fonte do texto (tenta usar as fontes na ordem, usa a última se não encontrar) */
+            background-color: #bfbef8;
+            /* Cor de fundo da página (roxo clarinho) */
+            margin: 20px;
+            /* Espaço entre o conteúdo e a borda da janela */
+        }
+
+
+        /* Estilo do cabeçalho do site */
+        header 
+            {
+            background-color: #1e1e57;
+            /* Fundo azul escuro/roxo */
+            color: rgb(255, 255, 255);
+            /* Cor do texto: branco */
+            padding: 20px;
+            /* <Espaço interno entre o texto e as bordas do cabeçalho> */
+            text-align: center;
+            /* Centraliza o texto*/
+            }
+
+
+        /* Estilo dos links dentro da barra de navegação */
+        nav a 
+            {
+
+            color: #ffffff;
+            /* Cor dos links: branco */
+            margin: 0 30px;
+            /* Espaço de 30px entre cada link (horizontal) */
+            text-decoration: none;
+            /* Remove o sublinhado padrão dos links */
+            font-size: 20px;
+            /* Tamanho da fonte dos links */
+            }
+
+
+        /* Estilo que aparece quando o mouse passa sobre o link */
+        nav a:hover {
+            
+            text-decoration: underline;
+            /* Adiciona sublinhado ao passar o mouse */
+            color: aqua;
+            /* Muda a cor para azul ciano */
+        }
+
+
+      
+        /* Estilo do container que envolve todos os cards */
+        .fundo  {
+            display: flex;
+            /* Usa flexbox para organizar os cards lado a lado */
+            gap: 10px;
+            /* Espaço de 10px entre os cards */
+            width: 100%;
+            /* Ocupa 100% da largura disponível */
+            height: 100%;
+            /* Ocupa 100% da altura disponível */
+            flex-wrap: wrap;
+            /* Permite que os cards quebrem para a linha de baixo quando não couberem */
+            justify-content: space-around;
+            /* Distribui os cards com espaço igual ao redor */
+            margin-top: 100px;
+            /* Espaço de 10px acima do container */
+        }
+
+
+        /* Estilo de cada card individualmente */
+        .card {   
+            width: 300px; /* Largura fixa de 300px */
+            height: 350px; /* Altura fixa de 350px */
+            align-items: center; /* Centraliza o conteúdo verticalmente */
+            text-align: center; /* Centraliza o texto */
+            background-color: rgb(93, 90, 186); /* Cor de fundo dos cards (roxo médio) */
+            border-radius: 15px; /* Cantos arredondados */
+            padding: 10px; 
+            
+        }
+
+        .card img {
+            /* Estilo da imagem dentro de cada card */
+            width: 100%;
+            /* Imagem ocupa toda a largura do card */
+            height: 80%;
+            /* Imagem ocupa 80% da altura do card */
+            object-fit: cover;
+            /* Recorta a imagem para preencher o espaço sem distorcer */
+            border-radius: 15px;
+            /* Cantos arredondados na imagem */
+        }
+
+        .card:hover {
+            /* Efeito visual quando o mouse passa sobre o card */
+            transform: translateY(-10px) scale(1.02);
+            /* Move o card 10px para cima e aumenta levemente o tamanho */
+            border-color: #f79708;
+            /* Muda a cor da borda para laranja */
+            box-shadow: 0 15px 20px #8b4141;
+            /* Adiciona uma sombra escura embaixo do card */
+            background-image: url(https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzU0Z3k5MnpycTV3dzlsdHl6OXJ0MXZ4ZmYwZWg4eTUwODEzdHkyayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ov9k1173PdfJWRsoE/giphy.gif);
+        }
+
+        .subtitulo {
+            /* Estilo da div do subtítulo abaixo do cabeçalho */
+            text-align: center;
+            /* Centraliza o texto */
+            color: #ffffff;
+            /* Cor do texto: branco */
+        }
